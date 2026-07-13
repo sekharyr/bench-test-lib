@@ -1,8 +1,0 @@
-package org.bench.pad.p0018
-// Auto-generated padding class #1837 — shared-library file-count load
-// (STORAGE-OPTIONS.md §12.4). Not referenced by any pipeline; exists to be
-// checked out into JENKINS_HOME on every build that loads this library.
-class Pad01837 implements Serializable {
-    int id() { return 1837 }
-    String tag() { return 'Pad01837' }
-}
